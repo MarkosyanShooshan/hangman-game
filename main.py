@@ -20,14 +20,13 @@ while not end_of_game:
     if guess in display:
         print(f"You've already guessed {guess}")
 
-    # chec guessed letter
     for i in range(word_length):
         letter =chosen_word[i]  
         if letter == guess:
             display[i]= letter
 
 
-    # Chec if user is wrong
+    
     if guess not in chosen_word:
         print(f"You guessed {guess},that's not in the word.You lose a life.")
         lives -= 1
@@ -36,10 +35,10 @@ while not end_of_game:
             print("You lose.")
 
 
-    # Join all the elements in the list and turn it into a String.
+   
     print(f"{' '.join(display)}")
 
-    # Chec if user has got all letters.
+    
     if "_" not in display:
         end_of_game = True
         print("You win.")
